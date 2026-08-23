@@ -8,7 +8,9 @@ When you say "use `<custom-name>`" to your agent, agent maps → actual skill na
 
 | Custom name | Actual skill | When to use |
 |---|---|---|
-| `review` | code-review | Reviewing PR, branch, or diff |
+| `quick-review` | quick-review | 30-sec plain-English diff sanity check |
+| `medium-review` | medium-review | ~2-min review: blast-radius + interrogate + judgment |
+| `advanced-review` | code-review | Full 2-axis review (Standards + Spec, parallel sub-agents) |
 | `debug` | diagnosing-bugs | Bug reported, test failing, weird behavior |
 | `unconflict` | resolving-merge-conflicts | Git merge/rebase mid-conflict |
 | `tdd` | tdd | Adding feature/fix — write test before code |

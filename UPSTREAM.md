@@ -47,6 +47,13 @@ how → cursor/plugins : pstack/skills/how
 figure-it-out → cursor/plugins : pstack/skills/figure-it-out
 ```
 
+## Local custom (personal, no upstream — do not sync)
+
+```
+quick-review
+medium-review
+```
+
 ## Untracked (local, not from upstream)
 
 ```
