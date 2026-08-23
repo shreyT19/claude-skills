@@ -11,9 +11,9 @@ When you say "use `<custom-name>`" to your agent, agent maps → actual skill na
 | `review` | code-review | Reviewing PR, branch, or diff |
 | `debug` | diagnosing-bugs | Bug reported, test failing, weird behavior |
 | `unconflict` | resolving-merge-conflicts | Git merge/rebase mid-conflict |
-| `test-first` | tdd | Adding feature/fix — write test before code |
-| `history` | why | "Why does X exist", "why picked Y" — design rationale dig |
-| `scope` | blast-radius | Before change: what else does this touch/break |
+| `tdd` | tdd | Adding feature/fix — write test before code |
+| `why` | why | "Why does X exist", "why picked Y" — design rationale dig |
+| `blast-radius` | blast-radius | Before change: what else does this touch/break |
 | `verify` | principle-prove-it-works | About to say "done" — run checks first |
 
 ## Frequent (10)
@@ -22,11 +22,11 @@ When you say "use `<custom-name>`" to your agent, agent maps → actual skill na
 |---|---|---|
 | `module` | codebase-design | Designing/refactoring module interface |
 | `domain` | domain-modeling | Naming things, defining domain terms |
-| `spike` | prototype | Unsure how — throwaway experiment to answer |
+| `prototype` | prototype | Unsure how — throwaway experiment to answer |
 | `research` | research | Investigate topic, gather docs/API facts |
-| `grill-me` | grilling | Stress-test plan/decision before commit |
-| `read-deep` | interrogate | Reading unfamiliar code to understand it |
-| `arch` | architect | Subsystem-level design decision |
+| `grilling` | grilling | Stress-test plan/decision before commit |
+| `interrogate` | interrogate | Reading unfamiliar code to understand it |
+| `architect` | architect | Subsystem-level design decision |
 | `postmortem` | reflect | After task done — capture lessons |
 | `yagni` | principle-laziness-protocol | About to add feature not asked for — stop |
 | `shrink` | principle-subtract-before-you-add | Adding code — check if existing can be cut instead |
@@ -38,19 +38,19 @@ When you say "use `<custom-name>`" to your agent, agent maps → actual skill na
 | `setup-wizard` | wizard | Human-only infra/creds/dashboard steps |
 | `write-agents-md` | writing-for-agents | Editing CLAUDE.md, AGENTS.md, or a skill |
 | `git-safe` | git-guardrails-claude-code | Set up hooks to block dangerous git ops |
-| `rephrase` | wait-what | Last message didn't land — retry simpler |
+| `wait-what` | wait-what | Last message didn't land — retry simpler |
 | `implement` | implement | Implement from spec/ticket end-to-end |
 | `handoff` | handoff | Session ending — next agent must continue |
-| `explain-code` | teach | "Teach me this subsystem/code" plainly |
+| `teach` | teach | "Teach me this subsystem/code" plainly |
 | `unslop` | unslop | Writing prose (RFC/doc) — kill AI voice |
 | `tech-doc` | technical-writing | Writing RFC / README / PR description |
 | `root-cause` | principle-fix-root-causes | Quick fix would hide real bug |
-| `brief` | principle-minimize-reader-load | Writing PR reply/comment — cut noise |
+| `brief-reading-user` | principle-minimize-reader-load | Writing PR reply/comment — cut noise |
 | `idempotent` | principle-make-operations-idempotent | Writing backend job / handler / migration |
 | `migrate-then-delete` | principle-migrate-callers-then-delete-legacy-apis | Refactoring API — no orphans |
 | `types-first` | principle-type-system-discipline | FE TS work — use types to enforce invariants |
 | `how-works` | how | "What does this code do at runtime" |
-| `unstick` | figure-it-out | Stuck, don't know how to proceed |
+| `figure-it-out` | figure-it-out | Stuck, don't know how to proceed |
 
 ## Talking to your agent
 
