@@ -52,6 +52,7 @@ figure-it-out → cursor/plugins : pstack/skills/figure-it-out
 ```
 quick-review
 medium-review
+pr-brief
 ```
 
 ## Untracked (local, not from upstream)
