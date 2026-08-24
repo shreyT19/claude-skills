@@ -3,7 +3,9 @@
 > A personal, curated stash of [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) skills. Handpicked, alias-friendly, and militantly opposed to installing stuff you'll never use.
 
 <p align="center">
-  <img src="./assets/hero.gif" alt="claude-skills hero" width="520" />
+  <img src="./assets/cat.gif" alt="a very serious cat, silently judging your PR" width="400" />
+  <br />
+  <sub><i>the maintainer, seen here contemplating whether your PR follows conventional commits</i></sub>
 </p>
 
 <p align="center">

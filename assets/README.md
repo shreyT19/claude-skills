@@ -4,7 +4,7 @@ Drop GIFs and images referenced by the root README here.
 
 Expected files (referenced from `../README.md`):
 
-- `hero.gif` — top hero GIF (something fun; suggested vibes: cats coding, "this is fine" dog, or your own screen recording of skills in action)
+- `cat.gif` — the hero cat (currently a random cat from [cataas.com](https://cataas.com) — swap for a better one anytime)
 - `alias-demo.gif` — short screen recording showing an alias being invoked in Claude Code
 - `sync-demo.gif` — short recording of `./scripts/sync-upstream.sh` running
 
